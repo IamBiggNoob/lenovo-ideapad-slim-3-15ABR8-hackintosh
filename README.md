@@ -1,0 +1,1 @@
+# lenovo-ideapad-slim-3-15ABR8-hackintosh
